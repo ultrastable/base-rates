@@ -4,20 +4,29 @@
 // answers 200 with non-JSON must be recorded, not mistaken for "no lean found".
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+
+// The test owns its data: the loop reads data/topics.json and data/entries.json from the working directory, and the real ones change as the loop
+// publishes (Open Questions published every topic, the queue went empty, and this test failed, taking the loop's own `npm test` gate down).
+const dir = mkdtempSync(join(tmpdir(), "loop-test-")); mkdirSync(join(dir, "data"));
+const topics = ["alpha reference class", "beta reference class"];
+writeFileSync(join(dir, "data/topics.json"), JSON.stringify({ topics })); writeFileSync(join(dir, "data/entries.json"), "[]");
+process.chdir(dir);
 
 process.env.GITHUB_TOKEN = "t"; process.env.GITHUB_REPOSITORY = "o/r"; process.env.MAX_ATTEMPTS = "2"; process.env.TRIES = "1";
 const { run } = await import("./loop.mjs");
 
 const { slug } = await import("./verify.mjs");
-const topics = JSON.parse(readFileSync("data/topics.json", "utf8")).topics, done = new Set(JSON.parse(readFileSync("data/entries.json", "utf8")).map(e => e.id));
+const done = new Set(), TOPIC = topics[0];
 const abs = "Despite many trials, the evidence on this question remains unresolved and further research is needed to decide it.";
 test("retries page through sources; the cap closes the issue as not planned", async () => {
   const calls = [], real = globalThis.fetch;
   globalThis.fetch = async (url, init = {}) => {
     const u = String(url); calls.push([init.method || "GET", u, init.body]);
     const json = o => new Response(JSON.stringify(o), { status: 200 });
-    if (u.includes("/issues?state=open")) return json(topics.filter(t => !done.has(slug(t))).map((t, n) => ({ number: t === "restaurant failure rate first years" ? 7 : 100 + n, title: "Find a sourced base rate: " + t, state: "open" })).sort(a => (a.number === 7 ? -1 : 1)));
+    if (u.includes("/issues?state=open")) return json(topics.filter(t => !done.has(slug(t))).map((t, n) => ({ number: t === TOPIC ? 7 : 100 + n, title: "Find a sourced base rate: " + t, state: "open" })).sort(a => (a.number === 7 ? -1 : 1)));
     if (u.includes("/issues?state=closed")) return json([]);
     if (u.endsWith("/issues/7")) return json({ comments: 1 });
     if (u.includes("crossref")) return json({ message: { items: [{ DOI: "10.1/x", title: ["T"], abstract: abs, issued: { "date-parts": [[2024]] } }] } });
