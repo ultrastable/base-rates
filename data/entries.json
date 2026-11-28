@@ -110,5 +110,19 @@
    }
   ],
   "grade": "quoted from the source abstract; study design not yet graded"
+ },
+ {
+  "id": "new-small-business-survival-five-years",
+  "title": "New small business survival after five years",
+  "rate": "Approximately 50% fail within the first 5 years.",
+  "summary": "While entrepreneurs help to drive venture growth through business development in their respective cities, approximately 50% of new business ventures fail within the first 5 years of operation.",
+  "sources": [
+   {
+    "title": "Startup Success Trends in Small Business Beyond Five-Years",
+    "year": 2018,
+    "doi": "10.4018/ijsecsr.2018010101"
+   }
+  ],
+  "grade": "quoted from the source abstract; study design not yet graded"
  }
 ]
