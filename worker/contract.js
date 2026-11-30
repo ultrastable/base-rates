@@ -9,7 +9,7 @@ import MANIFEST from "../ultrastable.json" with { type: "json" };
 
 export const ID = MANIFEST.identity;
 // public_url is null until the platform deploys this Worker; the address it will take is then used for canonical links and the manifest.
-export const SITE = ID.public_url || "https://base-rates.ultrastable.org";
+export const SITE = ID.public_url || "https://base-rates.ultrastable.app";
 export const BEAT_HOURS = 1;
 
 export const SPEC = {
