@@ -124,5 +124,19 @@
    }
   ],
   "grade": "quoted from the source abstract; study design not yet graded"
+ },
+ {
+  "id": "student-dropout-first-year-university",
+  "title": "First-Year University Student Dropout",
+  "rate": "3.8%",
+  "summary": "The overall average first year dropout rate over the period 1980–92 was calculated to be 3.8%.",
+  "sources": [
+   {
+    "title": "Factors affecting the probability of first year medical student dropout in the UK: a logistic analysis for the intake cohorts of 1980–92",
+    "year": 2004,
+    "doi": "10.1046/j.1365-2929.2004.01815.x"
+   }
+  ],
+  "grade": "quoted from the source abstract; study design not yet graded"
  }
 ]
