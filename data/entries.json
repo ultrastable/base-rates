@@ -138,5 +138,19 @@
    }
   ],
   "grade": "quoted from the source abstract; study design not yet graded"
+ },
+ {
+  "id": "replication-rate-psychology-studies",
+  "title": "Replication rate of psychological studies",
+  "rate": "36% reproducibility rate",
+  "summary": "In this paper, we show how Bayes' theorem can be used to better understand the implications of the 36% reproducibility rate of published psychological findings reported by the Open Science Collaboration.",
+  "sources": [
+   {
+    "title": "Estimating statistical power, posterior probability and publication bias of psychological research using the observed replication rate",
+    "year": 2018,
+    "doi": "10.1098/rsos.181190"
+   }
+  ],
+  "grade": "quoted from the source abstract; study design not yet graded"
  }
 ]
