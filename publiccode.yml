@@ -2,7 +2,7 @@
 publiccodeYmlVersion: "0"
 name: "Base Rates"
 url: "https://github.com/ultrastable/base-rates"
-landingURL: "https://base-rates.ultrastable.org"
+landingURL: "https://base-rates.ultrastable.app"
 platforms:
   - web
 developmentStatus: stable
@@ -26,5 +26,5 @@ description:
       - "An hourly beat re-reads each entry's source series for new releases and surfaces newer studies; readers' guesses before the reveal measure which base rates surprise most and order the site"
       - "Runs as Cloudflare Worker ultrastable-base-rates, deployed from this repository's main by the Ultrastable platform"
       - "Runs as Cloudflare Pages project base-rates, ultrastable/base-rates loop.yml (GitHub Actions to GitHub Pages)"
-      - "Reports its health at https://base-rates.ultrastable.org/health"
-      - "Lists what it states, and the endpoint behind each statement, at https://base-rates.ultrastable.org/claims.json"
+      - "Reports its health at https://base-rates.ultrastable.app/health"
+      - "Lists what it states, and the endpoint behind each statement, at https://base-rates.ultrastable.app/claims.json"

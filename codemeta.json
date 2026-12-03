@@ -4,7 +4,7 @@
  "name": "Base Rates",
  "description": "Before you decide, see what usually happens: graded base rates for life, work and policy choices, and your own forecasting record.",
  "codeRepository": "https://github.com/ultrastable/base-rates",
- "url": "https://base-rates.ultrastable.org",
+ "url": "https://base-rates.ultrastable.app",
  "license": "https://github.com/ultrastable/base-rates/blob/main/LICENSE",
  "author": [
   {

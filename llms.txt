@@ -6,10 +6,10 @@ An hourly beat re-reads each entry's source series for new releases and surfaces
 
 ## Live
 
-- [Base Rates](https://base-rates.ultrastable.org/): the running system
-- [Health report](https://base-rates.ultrastable.org/health): the result of its last tick
-- [Statements](https://base-rates.ultrastable.org/claims.json): what it states, and the endpoint behind each statement
-- [llms.txt](https://base-rates.ultrastable.org/llms.txt): the index the running system serves, with every route it answers
+- [Base Rates](https://base-rates.ultrastable.app/): the running system
+- [Health report](https://base-rates.ultrastable.app/health): the result of its last tick
+- [Statements](https://base-rates.ultrastable.app/claims.json): what it states, and the endpoint behind each statement
+- [llms.txt](https://base-rates.ultrastable.app/llms.txt): the index the running system serves, with every route it answers
 
 ## Start here
 
