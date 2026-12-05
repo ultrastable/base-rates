@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "system": "Base Rates",
+ "stage": "publishing",
+ "blocks_next": null,
+ "entries": 11,
+ "halted": false,
+ "clock": "ticking",
+ "every_hours": 1,
+ "reread": {
+  "fresh": 2,
+  "of": 11,
+  "share": 0.182,
+  "within_days": 7
+ },
+ "last_beat": "2026-12-05T20:55:19.361Z",
+ "last_error": null
+}
